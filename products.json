@@ -1,0 +1,30 @@
+[
+  {
+    "id": "exemplo-iphone",
+    "nome": "iPhone 13 128GB",
+    "preco": "R$ 2.500",
+    "descricao": "iPhone 13 128GB, cor meia-noite, bateria 92%, sem marcas de uso",
+    "diferenciais": [
+      "Sem marcas de uso",
+      "Acompanha caixa original e carregador",
+      "Nota fiscal disponível"
+    ],
+    "palavrasChave": ["iphone", "celular", "apple", "smartphone", "13"],
+    "estoque": 1,
+    "negociavel": true
+  },
+  {
+    "id": "exemplo-notebook",
+    "nome": "Notebook Dell Inspiron 15",
+    "preco": "R$ 1.800",
+    "descricao": "Dell Inspiron 15, i5 11ª geração, 8GB RAM, 256GB SSD",
+    "diferenciais": [
+      "Bateria dura 6h",
+      "Teclado retroiluminado",
+      "Leve e portátil"
+    ],
+    "palavrasChave": ["notebook", "dell", "laptop", "computador", "inspiron"],
+    "estoque": 1,
+    "negociavel": true
+  }
+]
